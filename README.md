@@ -3,11 +3,20 @@
 ## Descripción del Proyecto
 Carrito Robot autónomo que repartirá almuerzos a un grado específico de primaria, solucionando la falta de orden a la hora de repartir los almuerzos.
 
+## Problema Identificado
+La falta de orden a la hora de repartir los almuerzos.
+
+## Objetivo General
+Desarrollar un carrito robot que sea util para la institución
+
 ## Tecnologías Utilizadas
 * React.js
 * Vite
 * HTML5 y CSS3
 * Git y GitHub
+
+## Estado del Proyecto
+Fase 1: Cotizaciones
 
 ## Autor
 * **Mariana Pedrozo** - mpedrozo@mail.colsam.co
@@ -17,9 +26,10 @@ Carrito Robot autónomo que repartirá almuerzos a un grado específico de prima
 
 ## Mis Hobbies
 
-- Probar nuevas tendencias y audios en TikTok
+- Probar nuevos audios en TikTok
 - Tomar fotos estéticas para Instagram
-- Ver videos de rutinas y estilo de vida en YouTube
+- Ver videos y peliculas
+- Dormir
 
 ## Mis Tecnologías Favoritas
 
